@@ -1,4 +1,4 @@
-
+ 
 [![MasterHead](https://github.com/Dark-Niket/Dark-Niket/blob/main/github-header-image%20(2).png)](https://github.com/Dark-Niket)
 
 <h1 align="center"> Niket Basu </h1>
@@ -24,7 +24,26 @@
 
 ### 🚀 Featured Project
 
-[![C_programs](https://github-readme-stats.vercel.app/api/pin/?username=Dark-Niket&repo=C_programs&theme=dark)](https://github.com/Dark-Niket/C_programs)
+<div align="center">
+  <table>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/Dark-Niket/C_programs">
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=Dark-Niket&repo=C_programs&theme=dark&hide_border=true" alt="C_programs repository card" />
+        </a>
+        <br />
+        <strong>C programs and practice projects</strong>
+        <br />
+        <a href="https://github.com/Dark-Niket/C_programs">View repository →</a>
+      </td>
+    </tr>
+  </table>
+  <p>
+    <img src="https://img.shields.io/badge/Language-C-00599C?style=flat-square&logo=c&logoColor=white" alt="Language: C" />
+    <a href="https://github.com/Dark-Niket/C_programs/stargazers"><img src="https://img.shields.io/github/stars/Dark-Niket/C_programs?style=flat-square&label=stars" alt="C_programs stars" /></a>
+    <a href="https://github.com/Dark-Niket/C_programs"><img src="https://img.shields.io/github/last-commit/Dark-Niket/C_programs?style=flat-square&label=updated" alt="C_programs last commit" /></a>
+  </p>
+</div>
 
 ---
 
@@ -50,9 +69,18 @@
 
 ### 📊 GitHub Stats
 
-![Dark-Niket's GitHub stats](https://github-readme-stats.vercel.app/api?username=Dark-Niket&show_icons=true&theme=dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Dark-Niket&layout=compact&theme=dark)
+<div align="center">
+  <table>
+    <tr>
+      <td align="center">
+        <img src="https://github-readme-stats.vercel.app/api?username=Dark-Niket&show_icons=true&theme=dark&hide_border=true&rank_icon=github" alt="Dark-Niket's GitHub stats" />
+      </td>
+      <td align="center">
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dark-Niket&layout=compact&theme=dark&hide_border=true" alt="Top Languages" />
+      </td>
+    </tr>
+  </table>
+</div>
 
 ---
 
