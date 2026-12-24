@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 300" width="900" height="300" role="img" aria-labelledby="t d">
+<title id="t">NB-ECE operator dossier</title><desc id="d">Operator dossier for Niket Basu: B.Tech ECE at SXUK, inputs, outputs, cooling, clock and animated signal integrity bars.</desc>
+<style>:root{--hero-bg:#05080F;--hero-grid:#7CFFB2;--hero-grid-opacity:0.045;--hero-scanline:#FFFFFF;--hero-scanline-opacity:0.018;--hero-wave:#39FF88;--hero-name-grad-start:#EAF6F0;--hero-name-grad-mid:#FFE0B0;--hero-name-grad-end:#EAF6F0;--hero-rule:#FF9B42;--hero-equation:#FF9B42;--hero-equation-alt:#63D9F2;--meter-tube-bg:#0A0812;--meter-tube-stroke:#FFE0B0;--meter-tube-stroke-opacity:0.22;--meter-tube-ghost:#4D3628;--meter-filament:#FF9B42;--meter-filament-core:#FFF1D6;--meter-mesh:#D89A63;--meter-glass-opacity:0.09;--meter-bezel:#2A2438;--meter-panel-bg:#05080F;--nav-bg:#05080F;--nav-border:#0F5C38;--nav-rail:#39FF88;--nav-led:#39FF88;--nav-index:#FF9B42;--nav-label:#EAF6F0;--nav-sweep:#39FF88;--button-bg:#05080F;--button-bg-well:#0B1220;--button-border:#0F5C38;--button-trace:#39FF88;--button-trace-lock:#FF9B42;--button-label:#EAF6F0;--button-caption:#8BA0B8;--trace-bg:#05080F;--trace-grid:#163527;--trace-axis:#0F5C38;--trace-beam:#39FF88;--trace-axis-label:#7CFFB2;--trace-meta:#8BA0B8;--trace-stamp:#4E647C;--divider-line:#39FF88;--divider-pulse:#FF9B42;--panel-bg:#05080F;--panel-well:#080D17;--panel-border:#0F5C38;--panel-header:#FF9B42;--panel-title:#EAF6F0;--panel-body:#8BA0B8;--panel-dim:#4E647C;--panel-bar:#39FF88;--panel-bar-alt:#63D9F2;--footer-bg:#05080F;--footer-border:#0F5C38;--footer-code:#EAF6F0;--footer-caption:#8BA0B8;--footer-cursor:#39FF88}text{font-family:'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace}
+/* Initial states are always fully legible for static SVG renderers and reduced-motion users. */
+.blink{animation:blink 1.4s steps(2,end) infinite}
+.pulse{animation:pulse 3.2s ease-in-out infinite}
+.sweep{stroke-dasharray:1400;animation:sweep 5s linear infinite}
+.flow{stroke-dasharray:9 11;animation:flow 2.4s linear infinite}
+.drift{animation:drift 90s linear infinite}
+.drift-rev{animation:drift 60s linear infinite reverse}
+.travel{animation:travel 6s linear infinite}
+.flicker{animation:flicker 18s steps(1,end) infinite}
+.scan-sweep{animation:scan-sweep 7s linear infinite}
+@keyframes blink{50%{opacity:.22}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.45}}
+@keyframes sweep{0%{stroke-dashoffset:1400}65%,100%{stroke-dashoffset:0}}
+@keyframes flow{to{stroke-dashoffset:-40}}
+@keyframes drift{to{transform:rotate(360deg)}}
+@keyframes travel{0%{transform:translateX(-60px);opacity:0}10%,88%{opacity:1}100%{transform:translateX(960px);opacity:0}}
+@keyframes flicker{0%,100%{opacity:1}2%,3%,51%,52%,74%{opacity:.82}2.4%{opacity:.55}}
+@keyframes scan-sweep{0%{transform:translateY(-120px)}100%{transform:translateY(480px)}}
+@media (prefers-reduced-motion:reduce){.blink,.pulse,.sweep,.flow,.drift,.drift-rev,.travel,.flicker,.scan-sweep{animation:none;stroke-dashoffset:0;opacity:1}}
+</style>
+<defs>
+<pattern id="sdots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".9" fill="#7CFFB2" opacity="0.045"/></pattern>
+<pattern id="sscan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#FFFFFF" opacity="0.018"/></pattern>
+<pattern id="smesh" width="7" height="12.124" patternUnits="userSpaceOnUse"><path d="M0,0 L3.5,2.02 L3.5,6.06 L0,8.08 M3.5,6.06 L7,8.08 M7,0 L3.5,2.02" fill="none" stroke="#D89A63" stroke-width=".45" opacity=".55"/></pattern>
+<pattern id="sgrid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#163527"/></pattern>
+<radialGradient id="svig" cx="50%" cy="45%" r="75%"><stop offset="55%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity=".45"/></radialGradient>
+<radialGradient id="sember" cx="50%" cy="35%" r="65%"><stop offset="0" stop-color="#FF9B42" stop-opacity=".16"/><stop offset="100%" stop-color="#FF9B42" stop-opacity="0"/></radialGradient>
+<linearGradient id="sglass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0.09"/><stop offset=".22" stop-color="#fff" stop-opacity=".025"/><stop offset=".8" stop-color="#fff" stop-opacity=".02"/><stop offset="1" stop-color="#fff" stop-opacity=".07"/></linearGradient>
+<filter id="sglow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="5.5" result="b1"/><feGaussianBlur stdDeviation="1.6" result="b2"/><feMerge><feMergeNode in="b1"/><feMergeNode in="b1"/><feMergeNode in="b2"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="ssoft" x="-40%" y="-60%" width="180%" height="220%"><feGaussianBlur stdDeviation="3.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="sline" x="-20%" y="-80%" width="140%" height="260%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+
+<rect width="900" height="300" rx="16" fill="#05080F"/>
+<rect width="900" height="300" rx="16" fill="url(#sdots)"/>
+<rect width="900" height="300" rx="16" fill="url(#sscan)"/>
+<rect x=".75" y=".75" width="898.5" height="298.5" rx="15.25" fill="none" stroke="#2A2438" stroke-width="1.5"/>
+<rect x="24" y="20" width="4" height="26" rx="2" fill="#39FF88"/>
+<circle class="blink" cx="44" cy="33" r="3.5" fill="#39FF88"/>
+<text x="60" y="38" font-size="12" font-weight="700" fill="#FF9B42">01</text>
+<text x="102" y="38" font-size="14" font-weight="700" letter-spacing="2.5" fill="#EAF6F0">OPERATOR DOSSIER</text>
+<text x="874" y="38" text-anchor="end" font-size="11" font-weight="700" letter-spacing="1.2" fill="#4E647C">CLASS: OBSERVER / BUILDER</text>
+<line x1="24" y1="56" x2="876" y2="56" stroke="#0F5C38" opacity=".65"/>
+<!-- radar reticle -->
+<g transform="translate(150 178)">
+  <circle r="88" fill="url(#sdots)" stroke="#0F5C38" opacity=".7"/>
+  <circle r="66" fill="none" stroke="#0F5C38" stroke-dasharray="3 6" opacity=".8"/>
+  <circle r="42" fill="none" stroke="#63D9F2" opacity=".45"/>
+  <line x1="-100" y1="0" x2="100" y2="0" stroke="#0F5C38" opacity=".5"/>
+  <line x1="0" y1="-100" x2="0" y2="100" stroke="#0F5C38" opacity=".5"/>
+  <g class="drift"><path d="M0 0 L66 0 A66 66 0 0 0 57 -33 Z" fill="#39FF88" opacity=".16"/><line x1="0" y1="0" x2="66" y2="0" stroke="#39FF88" stroke-width="2" filter="url(#sline)"/></g>
+  <circle r="6" fill="#39FF88" filter="url(#ssoft)"/>
+  <text x="0" y="118" text-anchor="middle" font-size="10.5" font-weight="700" letter-spacing="2" fill="#4E647C">NB-ECE · REV 01</text>
+</g>
+<!-- dossier fields -->
+<g font-size="12.5">
+  <text x="290" y="92" font-size="10.5" font-weight="700" letter-spacing="2" fill="#FF9B42">PART NUMBER</text>
+  <text x="290" y="114" font-size="20" font-weight="700" fill="#EAF6F0">NIKET BASU <tspan fill="#FF9B42">// NB-ECE</tspan></text>
+</g>
+<g font-size="12.5" fill="#8BA0B8">
+  <text x="290" y="148"><tspan font-weight="700" fill="#4E647C">PACKAGE  </tspan>B.Tech, Electronics &amp; Communication Engineering · SXUK</text>
+  <text x="290" y="174"><tspan font-weight="700" fill="#4E647C">INPUTS   </tspan>Electronics · Physics · Mathematics · Computer Science</text>
+  <text x="290" y="200"><tspan font-weight="700" fill="#4E647C">OUTPUTS  </tspan>Apps, web prototypes, C and Python programs</text>
+  <text x="290" y="226"><tspan font-weight="700" fill="#4E647C">COOLING  </tspan>Football and music</text>
+  <text x="290" y="252"><tspan font-weight="700" fill="#4E647C">CLOCK    </tspan>Curiosity, overclocked by deadlines</text>
+</g>
+<!-- animated telemetry bars -->
+<g transform="translate(290 270)">
+  <text x="0" y="0" font-size="10" font-weight="700" letter-spacing="2" fill="#4E647C">SIGNAL INTEGRITY</text>
+  <g transform="translate(180 -10)">
+    <rect x="0" y="0" width="14" height="10" rx="2" fill="#39FF88" opacity=".35"/>
+    <rect x="20" y="0" width="14" height="10" rx="2" fill="#39FF88" opacity=".55"/>
+    <rect x="40" y="0" width="14" height="10" rx="2" class="blink" fill="#39FF88"/>
+    <rect x="60" y="0" width="14" height="10" rx="2" class="pulse" fill="#39FF88"/>
+    <rect x="80" y="0" width="14" height="10" rx="2" fill="#39FF88" opacity=".25"/>
+    <rect x="100" y="0" width="14" height="10" rx="2" fill="#39FF88" opacity=".15"/>
+  </g>
+  <circle class="blink" cx="428" cy="-5" r="3.5" fill="#39FF88"/>
+  <text x="440" y="0" font-size="10" font-weight="700" letter-spacing="1.5" fill="#39FF88">ONLINE</text>
+</g>
+
+</svg>

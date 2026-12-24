@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 46" width="200" height="46" role="img" aria-label="Section 05: DEBUG LAB">
-<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
-<rect x="1" y="1" width="198" height="44" rx="6" fill="#07110d" stroke="#2b5c45"/>
-<rect x="1" y="1" width="4" height="44" rx="2" fill="#39ff88"/>
-<circle cx="22" cy="23" r="3.5" fill="#39ff88"/>
-<text x="36" y="28" font-size="12" fill="#ffc857">05</text>
-<text x="62" y="28" font-size="13" font-weight="700" fill="#e8fff1" letter-spacing="1">DEBUG LAB</text>
-</svg>

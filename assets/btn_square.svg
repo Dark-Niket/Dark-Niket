@@ -1,10 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 62" width="220" height="62" role="img" aria-label="Inject SQUARE probe (bandwidth)">
-<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
-<rect x="1" y="1" width="218" height="60" rx="7" fill="#07110d" stroke="#2b5c45"/>
-<rect x="8" y="8" width="72" height="44" rx="4" fill="#0a1a13" stroke="#2b5c45"/>
-<path d="M8 30 H80" stroke="#163527" stroke-width="1"/>
-<path d="M10 44 H22 V16 H38 V44 H54 V16 H70" fill="none" stroke="#39ff88" stroke-width="2.2" stroke-linejoin="round"/>
-<text x="94" y="28" font-size="16" font-weight="700" fill="#e8fff1" letter-spacing="2">SQUARE</text>
-<text x="94" y="46" font-size="11" fill="#8fd9ae">test: bandwidth</text>
-<circle cx="206" cy="14" r="3" fill="#ffc857"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 220 64" width="220" height="64" role="img" aria-labelledby="t d">
+<title id="t">Inject square probe: bandwidth</title><desc id="d">Animated button to inject a square probe into the shared signal bench, testing bandwidth.</desc>
+<style>:root{--hero-bg:#05080F;--hero-grid:#7CFFB2;--hero-grid-opacity:0.045;--hero-scanline:#FFFFFF;--hero-scanline-opacity:0.018;--hero-wave:#39FF88;--hero-name-grad-start:#EAF6F0;--hero-name-grad-mid:#FFE0B0;--hero-name-grad-end:#EAF6F0;--hero-rule:#FF9B42;--hero-equation:#FF9B42;--hero-equation-alt:#63D9F2;--meter-tube-bg:#0A0812;--meter-tube-stroke:#FFE0B0;--meter-tube-stroke-opacity:0.22;--meter-tube-ghost:#4D3628;--meter-filament:#FF9B42;--meter-filament-core:#FFF1D6;--meter-mesh:#D89A63;--meter-glass-opacity:0.09;--meter-bezel:#2A2438;--meter-panel-bg:#05080F;--nav-bg:#05080F;--nav-border:#0F5C38;--nav-rail:#39FF88;--nav-led:#39FF88;--nav-index:#FF9B42;--nav-label:#EAF6F0;--nav-sweep:#39FF88;--button-bg:#05080F;--button-bg-well:#0B1220;--button-border:#0F5C38;--button-trace:#39FF88;--button-trace-lock:#FF9B42;--button-label:#EAF6F0;--button-caption:#8BA0B8;--trace-bg:#05080F;--trace-grid:#163527;--trace-axis:#0F5C38;--trace-beam:#39FF88;--trace-axis-label:#7CFFB2;--trace-meta:#8BA0B8;--trace-stamp:#4E647C;--divider-line:#39FF88;--divider-pulse:#FF9B42;--panel-bg:#05080F;--panel-well:#080D17;--panel-border:#0F5C38;--panel-header:#FF9B42;--panel-title:#EAF6F0;--panel-body:#8BA0B8;--panel-dim:#4E647C;--panel-bar:#39FF88;--panel-bar-alt:#63D9F2;--footer-bg:#05080F;--footer-border:#0F5C38;--footer-code:#EAF6F0;--footer-caption:#8BA0B8;--footer-cursor:#39FF88}text{font-family:'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace}
+/* Initial states are always fully legible for static SVG renderers and reduced-motion users. */
+.blink{animation:blink 1.4s steps(2,end) infinite}
+.pulse{animation:pulse 3.2s ease-in-out infinite}
+.sweep{stroke-dasharray:1400;animation:sweep 5s linear infinite}
+.flow{stroke-dasharray:9 11;animation:flow 2.4s linear infinite}
+.drift{animation:drift 90s linear infinite}
+.drift-rev{animation:drift 60s linear infinite reverse}
+.travel{animation:travel 6s linear infinite}
+.flicker{animation:flicker 18s steps(1,end) infinite}
+.scan-sweep{animation:scan-sweep 7s linear infinite}
+@keyframes blink{50%{opacity:.22}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.45}}
+@keyframes sweep{0%{stroke-dashoffset:1400}65%,100%{stroke-dashoffset:0}}
+@keyframes flow{to{stroke-dashoffset:-40}}
+@keyframes drift{to{transform:rotate(360deg)}}
+@keyframes travel{0%{transform:translateX(-60px);opacity:0}10%,88%{opacity:1}100%{transform:translateX(960px);opacity:0}}
+@keyframes flicker{0%,100%{opacity:1}2%,3%,51%,52%,74%{opacity:.82}2.4%{opacity:.55}}
+@keyframes scan-sweep{0%{transform:translateY(-120px)}100%{transform:translateY(480px)}}
+@media (prefers-reduced-motion:reduce){.blink,.pulse,.sweep,.flow,.drift,.drift-rev,.travel,.flicker,.scan-sweep{animation:none;stroke-dashoffset:0;opacity:1}}
+
+.bt{opacity:.8;animation:bt 3.2s ease-in-out infinite;animation-delay:-0.60s}
+@keyframes bt{0%,100%{opacity:.35}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.bt{animation:none;opacity:.8}}
+</style>
+<defs>
+<pattern id="bsquaredots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".9" fill="#7CFFB2" opacity="0.045"/></pattern>
+<pattern id="bsquarescan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#FFFFFF" opacity="0.018"/></pattern>
+<pattern id="bsquaremesh" width="7" height="12.124" patternUnits="userSpaceOnUse"><path d="M0,0 L3.5,2.02 L3.5,6.06 L0,8.08 M3.5,6.06 L7,8.08 M7,0 L3.5,2.02" fill="none" stroke="#D89A63" stroke-width=".45" opacity=".55"/></pattern>
+<pattern id="bsquaregrid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#163527"/></pattern>
+<radialGradient id="bsquarevig" cx="50%" cy="45%" r="75%"><stop offset="55%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity=".45"/></radialGradient>
+<radialGradient id="bsquareember" cx="50%" cy="35%" r="65%"><stop offset="0" stop-color="#FF9B42" stop-opacity=".16"/><stop offset="100%" stop-color="#FF9B42" stop-opacity="0"/></radialGradient>
+<linearGradient id="bsquareglass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0.09"/><stop offset=".22" stop-color="#fff" stop-opacity=".025"/><stop offset=".8" stop-color="#fff" stop-opacity=".02"/><stop offset="1" stop-color="#fff" stop-opacity=".07"/></linearGradient>
+<filter id="bsquareglow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="5.5" result="b1"/><feGaussianBlur stdDeviation="1.6" result="b2"/><feMerge><feMergeNode in="b1"/><feMergeNode in="b1"/><feMergeNode in="b2"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="bsquaresoft" x="-40%" y="-60%" width="180%" height="220%"><feGaussianBlur stdDeviation="3.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="bsquareline" x="-20%" y="-80%" width="140%" height="260%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+
+<rect x="1" y="1" width="218" height="62" rx="7" fill="#05080F" stroke="#0F5C38"/>
+<rect class="bt" x="1" y="1" width="218" height="62" rx="7" fill="none" stroke="#39FF88" stroke-width="1.2"/>
+<rect x="8" y="8" width="72" height="46" rx="4" fill="#0B1220" stroke="#0F5C38"/>
+<path d="M8 31 H80" stroke="#163527" stroke-width="1"/>
+<path d="M10 44 H22 V16 H38 V44 H54 V16 H70" fill="none" stroke="#39FF88" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" filter="url(#bsquareline)"/>
+<text x="94" y="28" font-size="12.5" font-weight="700" letter-spacing="1" fill="#EAF6F0">SQUARE</text>
+<text x="94" y="46" font-size="10.5" fill="#8BA0B8">bandwidth</text>
+<circle class="blink" cx="204" cy="14" r="2.5" fill="#39FF88" style="animation-delay:-0.60s"/>
+
 </svg>

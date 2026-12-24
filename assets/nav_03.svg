@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 200 46" width="200" height="46" role="img" aria-labelledby="t d">
+<title id="t">Section 03: CHANNELS</title><desc id="d">Animated navigation chip for section 03, CHANNELS.</desc>
+<style>:root{--hero-bg:#05080F;--hero-grid:#7CFFB2;--hero-grid-opacity:0.045;--hero-scanline:#FFFFFF;--hero-scanline-opacity:0.018;--hero-wave:#39FF88;--hero-name-grad-start:#EAF6F0;--hero-name-grad-mid:#FFE0B0;--hero-name-grad-end:#EAF6F0;--hero-rule:#FF9B42;--hero-equation:#FF9B42;--hero-equation-alt:#63D9F2;--meter-tube-bg:#0A0812;--meter-tube-stroke:#FFE0B0;--meter-tube-stroke-opacity:0.22;--meter-tube-ghost:#4D3628;--meter-filament:#FF9B42;--meter-filament-core:#FFF1D6;--meter-mesh:#D89A63;--meter-glass-opacity:0.09;--meter-bezel:#2A2438;--meter-panel-bg:#05080F;--nav-bg:#05080F;--nav-border:#0F5C38;--nav-rail:#39FF88;--nav-led:#39FF88;--nav-index:#FF9B42;--nav-label:#EAF6F0;--nav-sweep:#39FF88;--button-bg:#05080F;--button-bg-well:#0B1220;--button-border:#0F5C38;--button-trace:#39FF88;--button-trace-lock:#FF9B42;--button-label:#EAF6F0;--button-caption:#8BA0B8;--trace-bg:#05080F;--trace-grid:#163527;--trace-axis:#0F5C38;--trace-beam:#39FF88;--trace-axis-label:#7CFFB2;--trace-meta:#8BA0B8;--trace-stamp:#4E647C;--divider-line:#39FF88;--divider-pulse:#FF9B42;--panel-bg:#05080F;--panel-well:#080D17;--panel-border:#0F5C38;--panel-header:#FF9B42;--panel-title:#EAF6F0;--panel-body:#8BA0B8;--panel-dim:#4E647C;--panel-bar:#39FF88;--panel-bar-alt:#63D9F2;--footer-bg:#05080F;--footer-border:#0F5C38;--footer-code:#EAF6F0;--footer-caption:#8BA0B8;--footer-cursor:#39FF88}text{font-family:'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace}
+/* Initial states are always fully legible for static SVG renderers and reduced-motion users. */
+.blink{animation:blink 1.4s steps(2,end) infinite}
+.pulse{animation:pulse 3.2s ease-in-out infinite}
+.sweep{stroke-dasharray:1400;animation:sweep 5s linear infinite}
+.flow{stroke-dasharray:9 11;animation:flow 2.4s linear infinite}
+.drift{animation:drift 90s linear infinite}
+.drift-rev{animation:drift 60s linear infinite reverse}
+.travel{animation:travel 6s linear infinite}
+.flicker{animation:flicker 18s steps(1,end) infinite}
+.scan-sweep{animation:scan-sweep 7s linear infinite}
+@keyframes blink{50%{opacity:.22}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.45}}
+@keyframes sweep{0%{stroke-dashoffset:1400}65%,100%{stroke-dashoffset:0}}
+@keyframes flow{to{stroke-dashoffset:-40}}
+@keyframes drift{to{transform:rotate(360deg)}}
+@keyframes travel{0%{transform:translateX(-60px);opacity:0}10%,88%{opacity:1}100%{transform:translateX(960px);opacity:0}}
+@keyframes flicker{0%,100%{opacity:1}2%,3%,51%,52%,74%{opacity:.82}2.4%{opacity:.55}}
+@keyframes scan-sweep{0%{transform:translateY(-120px)}100%{transform:translateY(480px)}}
+@media (prefers-reduced-motion:reduce){.blink,.pulse,.sweep,.flow,.drift,.drift-rev,.travel,.flicker,.scan-sweep{animation:none;stroke-dashoffset:0;opacity:1}}
+
+.ns{animation:ns 6s linear infinite;animation-delay:-1.60s}
+@keyframes ns{0%{transform:translateX(-200px)}22%,100%{transform:translateX(200px)}}
+@media (prefers-reduced-motion:reduce){.ns{animation:none;opacity:0}}
+</style>
+<defs><linearGradient id="n03sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#39FF88" stop-opacity="0"/><stop offset=".5" stop-color="#39FF88" stop-opacity=".6"/><stop offset="1" stop-color="#39FF88" stop-opacity="0"/></linearGradient></defs>
+
+<clipPath id="n03c"><rect x="1" y="1" width="198" height="44" rx="6"/></clipPath>
+<rect x="1" y="1" width="198" height="44" rx="6" fill="#05080F" stroke="#0F5C38"/>
+<rect x="1" y="1" width="4" height="44" rx="2" fill="#39FF88"/>
+<g clip-path="url(#n03c)"><rect class="ns" x="0" y="0" width="60" height="2" fill="url(#n03sw)"/></g>
+<circle class="blink" cx="22" cy="23" r="3.5" fill="#39FF88" style="animation-delay:-1.60s"/>
+<text x="36" y="28" font-size="12" font-weight="700" fill="#FF9B42">03</text>
+<text x="62" y="28" font-size="12.5" font-weight="700" letter-spacing="1" fill="#EAF6F0">CHANNELS</text>
+
+</svg>

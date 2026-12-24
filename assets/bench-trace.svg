@@ -1,21 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 210" width="900" height="210" role="img" aria-label="Shared oscilloscope trace: STANDBY, 0 probes logged">
-<style>
-text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
-.trace{stroke-dasharray:2200;stroke-dashoffset:2200;animation:sweep 1.4s ease-out forwards}
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 214" width="900" height="214" role="img" aria-label="Shared oscilloscope trace: STANDBY, 0 probes logged"><title>Shared oscilloscope trace</title><desc>Deterministic oscilloscope trace for STANDBY, showing 0 logged probes.</desc><style>:root{--hero-bg:#05080F;--hero-grid:#7CFFB2;--hero-grid-opacity:0.045;--hero-scanline:#FFFFFF;--hero-scanline-opacity:0.018;--hero-wave:#39FF88;--hero-name-grad-start:#EAF6F0;--hero-name-grad-mid:#FFE0B0;--hero-name-grad-end:#EAF6F0;--hero-rule:#FF9B42;--hero-equation:#FF9B42;--hero-equation-alt:#63D9F2;--meter-tube-bg:#0A0812;--meter-tube-stroke:#FFE0B0;--meter-tube-stroke-opacity:0.22;--meter-tube-ghost:#4D3628;--meter-filament:#FF9B42;--meter-filament-core:#FFF1D6;--meter-mesh:#D89A63;--meter-glass-opacity:0.09;--meter-bezel:#2A2438;--meter-panel-bg:#05080F;--nav-bg:#05080F;--nav-border:#0F5C38;--nav-rail:#39FF88;--nav-led:#39FF88;--nav-index:#FF9B42;--nav-label:#EAF6F0;--nav-sweep:#39FF88;--button-bg:#05080F;--button-bg-well:#0B1220;--button-border:#0F5C38;--button-trace:#39FF88;--button-trace-lock:#FF9B42;--button-label:#EAF6F0;--button-caption:#8BA0B8;--trace-bg:#05080F;--trace-grid:#163527;--trace-axis:#0F5C38;--trace-beam:#39FF88;--trace-axis-label:#7CFFB2;--trace-meta:#8BA0B8;--trace-stamp:#4E647C;--divider-line:#39FF88;--divider-pulse:#FF9B42;--panel-bg:#05080F;--panel-well:#080D17;--panel-border:#0F5C38;--panel-header:#FF9B42;--panel-title:#EAF6F0;--panel-body:#8BA0B8;--panel-dim:#4E647C;--panel-bar:#39FF88;--panel-bar-alt:#63D9F2;--footer-bg:#05080F;--footer-border:#0F5C38;--footer-code:#EAF6F0;--footer-caption:#8BA0B8;--footer-cursor:#39FF88}text{font-family:'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace}
+.trace{stroke-dasharray:2200;animation:sweep 1.4s ease-out forwards}
 .led{animation:blink 1.4s steps(2) infinite}
-@keyframes sweep{to{stroke-dashoffset:0}}
+@keyframes sweep{from{stroke-dashoffset:2200}to{stroke-dashoffset:0}}
 @keyframes blink{50%{opacity:.25}}
 @media (prefers-reduced-motion:reduce){.trace{animation:none;stroke-dashoffset:0}.led{animation:none}}
-</style>
-<defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#163527"/></pattern></defs>
-<rect width="900" height="210" rx="12" fill="#07110d"/>
-<rect x="10" y="10" width="880" height="190" rx="6" fill="url(#grid)" stroke="#2b5c45"/>
-<path d="M10 110 H890" stroke="#2b5c45" stroke-dasharray="4 6" opacity=".7"/>
-<path d="M0 110 H900" fill="none" stroke="#39ff88" stroke-width="7" opacity=".14" stroke-linejoin="round" stroke-linecap="round"/>
-<path class="trace" pathLength="2200" d="M0 110 H900" fill="none" stroke="#39ff88" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
-<circle class="led" cx="30" cy="30" r="4" fill="#39ff88"/>
-<text x="42" y="34" font-size="12" fill="#8fd9ae">CH1  TRIG'D  ·  STANDBY</text>
-<text x="870" y="34" text-anchor="end" font-size="12" fill="#ffc857">PROBES: 0</text>
-<text x="30" y="186" font-size="11" fill="#5d8a72">DARK-NIKET / SIGNAL BENCH</text>
-<text x="870" y="186" text-anchor="end" font-size="11" fill="#5d8a72">UTC 2026-12-24 06:54</text>
-</svg>
+</style><defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#163527"/></pattern><filter id="l" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><rect width="900" height="214" rx="12" fill="#05080F"/>
+<rect x="10" y="10" width="880" height="194" rx="6" fill="url(#grid)" stroke="#0F5C38"/>
+<path d="M10 105 H890" stroke="#0F5C38" stroke-dasharray="4 6" opacity=".7"/>
+<path d="M0 105 H900" fill="none" stroke="#39FF88" stroke-width="7" opacity=".14" stroke-linejoin="round" stroke-linecap="round"/>
+<path class="trace" pathLength="2200" d="M0 105 H900" fill="none" stroke="#39FF88" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" filter="url(#l)"/>
+<circle class="led" cx="30" cy="30" r="4" fill="#39FF88"/>
+<text x="42" y="34" font-size="12" fill="#7CFFB2">CH1  TRIG'D  ·  STANDBY</text>
+<text x="870" y="34" text-anchor="end" font-size="12" fill="#FF9B42">PROBES: 0</text>
+<text x="30" y="166" font-size="10" fill="#4E647C">DARK-NIKET / PHASELOCK SIGNAL BENCH</text>
+<text x="870" y="166" text-anchor="end" font-size="10" fill="#4E647C">UTC 2026-12-24 07:03</text>
+<text x="450" y="191" text-anchor="middle" font-size="10" letter-spacing="2" fill="#4E647C">SCOPE IDLE  ·  SELECT A PROBE ABOVE TO INJECT</text></svg>
