@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 36" width="900" height="36" role="img" aria-label="Oscilloscope trace divider">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
+<path d="M0 18 H360 L372 6 L384 30 L396 18 H530 L540 12 L550 18 H900" fill="none" stroke="#39ff88" stroke-width="1.6" opacity=".75"/>
+<circle cx="372" cy="6" r="2" fill="#ffc857"/><circle cx="384" cy="30" r="2" fill="#ffc857"/>
+</svg>

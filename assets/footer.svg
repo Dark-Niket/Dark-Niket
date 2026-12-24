@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 112" width="900" height="112" role="img" aria-label="Footer: while (alive) { learn(); build(); debug(); } — @Dark-Niket NB-ECE">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
+<rect x="0" y="0" width="900" height="112" rx="12" fill="#07110d" stroke="#2b5c45"/>
+<circle cx="32" cy="56" r="5" fill="#39ff88"/>
+<text x="54" y="52" font-size="18" font-weight="700" fill="#e8fff1">while (alive) &#123; learn(); build(); debug(); &#125;</text>
+<text x="54" y="78" font-size="12" fill="#8fd9ae">@Dark-Niket  ·  NB-ECE  ·  signal acquired, loop running</text>
+<path d="M700 56 H740 L750 42 L762 70 L774 56 H868" fill="none" stroke="#39ff88" stroke-width="2"/>
+</svg>

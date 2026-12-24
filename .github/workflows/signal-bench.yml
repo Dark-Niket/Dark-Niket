@@ -1,0 +1,51 @@
+name: Signal bench
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: signal-bench
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    if: startsWith(github.event.issue.title, 'probe|') || github.event.issue.title == 'calibrate'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - id: bench
+        name: Inject probe and redraw trace
+        run: python scripts/signal_bench.py
+        env:
+          BENCH_TITLE: ${{ github.event.issue.title }}
+          BENCH_ACTOR: ${{ github.event.issue.user.login }}
+          BENCH_ISSUE: ${{ github.event.issue.number }}
+          BENCH_OWNER: ${{ github.repository_owner }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin main
+          if git diff --quiet; then
+            echo "No bench changes."
+            exit 0
+          fi
+          git commit -am "chore: inject bench probe [skip ci]"
+          git push
+      - name: Reply and close issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPLY: ${{ steps.bench.outputs.reply }}
+          ISSUE: ${{ github.event.issue.number }}
+        run: |
+          gh issue comment "$ISSUE" --body "$REPLY"
+          gh issue close "$ISSUE"

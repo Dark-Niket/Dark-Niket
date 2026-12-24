@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240" role="img" aria-label="DIP-8 pinout of NB-ECE: VCC curiosity, CLK deadlines, DATA code, ADC music, RX feedback, TX ideas, GPIO football, GND sleep">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}</style>
+<rect x="0" y="0" width="900" height="240" rx="12" fill="#07110d"/>
+<rect x="290" y="24" width="320" height="192" rx="10" fill="#0a1a13" stroke="#2b5c45" stroke-width="1.5"/>
+<path d="M430 24 A20 20 0 0 0 470 24" fill="#07110d" stroke="#2b5c45" stroke-width="1.5"/>
+<text x="450" y="112" text-anchor="middle" font-size="34" font-weight="700" fill="#e8fff1" letter-spacing="6">NB-ECE</text>
+<text x="450" y="140" text-anchor="middle" font-size="13" fill="#8fd9ae" letter-spacing="2">DIP-8 · GENERAL PURPOSE STUDENT</text>
+<text x="450" y="176" text-anchor="middle" font-size="11" fill="#5d8a72">do not exceed maximum curiosity</text>
+<rect x="266" y="43" width="24" height="10" rx="2" fill="#ffc857"/>
+<text x="256" y="52" text-anchor="end" font-size="14" font-weight="700" fill="#39ff88">1 · VCC</text>
+<text x="256" y="68" text-anchor="end" font-size="11" fill="#5d8a72">curiosity</text>
+<rect x="266" y="87" width="24" height="10" rx="2" fill="#ffc857"/>
+<text x="256" y="96" text-anchor="end" font-size="14" font-weight="700" fill="#39ff88">2 · CLK</text>
+<text x="256" y="112" text-anchor="end" font-size="11" fill="#5d8a72">deadlines</text>
+<rect x="266" y="131" width="24" height="10" rx="2" fill="#ffc857"/>
+<text x="256" y="140" text-anchor="end" font-size="14" font-weight="700" fill="#39ff88">3 · DATA</text>
+<text x="256" y="156" text-anchor="end" font-size="11" fill="#5d8a72">code</text>
+<rect x="266" y="175" width="24" height="10" rx="2" fill="#ffc857"/>
+<text x="256" y="184" text-anchor="end" font-size="14" font-weight="700" fill="#39ff88">4 · ADC</text>
+<text x="256" y="200" text-anchor="end" font-size="11" fill="#5d8a72">music</text>
+<rect x="610" y="43" width="24" height="10" rx="2" fill="#ffc857"/>
+<text x="644" y="52" font-size="14" font-weight="700" fill="#39ff88">8 · GND</text>
+<text x="644" y="68" font-size="11" fill="#5d8a72">sleep</text>
+<rect x="610" y="87" width="24" height="10" rx="2" fill="#ffc857"/>
+<text x="644" y="96" font-size="14" font-weight="700" fill="#39ff88">7 · GPIO</text>
+<text x="644" y="112" font-size="11" fill="#5d8a72">football</text>
+<rect x="610" y="131" width="24" height="10" rx="2" fill="#ffc857"/>
+<text x="644" y="140" font-size="14" font-weight="700" fill="#39ff88">6 · TX</text>
+<text x="644" y="156" font-size="11" fill="#5d8a72">ideas</text>
+<rect x="610" y="175" width="24" height="10" rx="2" fill="#ffc857"/>
+<text x="644" y="184" font-size="14" font-weight="700" fill="#39ff88">5 · RX</text>
+<text x="644" y="200" font-size="11" fill="#5d8a72">feedback</text>
+</svg>
