@@ -41,7 +41,7 @@
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
 <!-- CAPTURE:START -->
-<p align="center"><a href="https://github.com/Dark-Niket?tab=repositories"><img src="assets/channels.svg?t=202612252114" width="100%" alt="Live signal channels" /></a></p>
+<p align="center"><a href="https://github.com/Dark-Niket?tab=repositories"><img src="assets/channels.svg?t=202612260133" width="100%" alt="Live signal channels" /></a></p>
 <!-- CAPTURE:END -->
 
 <!-- REPOS:START -->
@@ -49,7 +49,7 @@
 <!-- REPOS:END -->
 
 <!-- LANGS:START -->
-<p align="center"><img src="assets/spectrum.svg?t=202612252114" width="100%" alt="Language spectrum analyser" /></p>
+<p align="center"><img src="assets/spectrum.svg?t=202612260133" width="100%" alt="Language spectrum analyser" /></p>
 <!-- LANGS:END -->
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
